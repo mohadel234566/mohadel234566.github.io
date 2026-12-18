@@ -1,0 +1,428 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <!-- Background Room Atmosphere Gradient -->
+    <linearGradient id="bgHome" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#162a3f" />
+      <stop offset="45%" stop-color="#112234" />
+      <stop offset="85%" stop-color="#0a1522" />
+      <stop offset="100%" stop-color="#060c14" />
+    </linearGradient>
+
+    <!-- Warm Ambient Window / Lamp Lighting -->
+    <radialGradient id="warmLight" cx="85%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#fed7aa" stop-opacity="0.35" />
+      <stop offset="40%" stop-color="#fdba74" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#fdba74" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Nurse Scrubs Royal Blue -->
+    <linearGradient id="scrubsBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="35%" stop-color="#2563eb" />
+      <stop offset="80%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#1e40af" />
+    </linearGradient>
+
+    <linearGradient id="scrubsShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+
+    <!-- Skin Tone Gradients -->
+    <linearGradient id="skinNurse" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#f2c099" />
+      <stop offset="50%" stop-color="#dfa479" />
+      <stop offset="100%" stop-color="#bd8259" />
+    </linearGradient>
+
+    <!-- Nitrile Medical Glove Cyan / Blue -->
+    <linearGradient id="gloveCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" />
+      <stop offset="30%" stop-color="#38bdf8" />
+      <stop offset="70%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+
+    <!-- VAC Machine Body Gradients -->
+    <linearGradient id="vacWhiteBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="40%" stop-color="#ffffff" />
+      <stop offset="80%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <linearGradient id="vacDarkCasing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="50%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+
+    <!-- VAC Canister Clear Acrylic -->
+    <linearGradient id="canisterGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6" />
+      <stop offset="15%" stop-color="#e0f2fe" stop-opacity="0.25" />
+      <stop offset="70%" stop-color="#bae6fd" stop-opacity="0.3" />
+      <stop offset="90%" stop-color="#7dd3fc" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.55" />
+    </linearGradient>
+
+    <!-- Canister Liquid Drainage -->
+    <linearGradient id="drainageLiquid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="60%" stop-color="#0284c7" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#0369a1" stop-opacity="0.85" />
+    </linearGradient>
+
+    <!-- Clear Medical Tubing -->
+    <linearGradient id="tubeGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85" />
+      <stop offset="35%" stop-color="#bae6fd" stop-opacity="0.5" />
+      <stop offset="75%" stop-color="#0284c7" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.7" />
+    </linearGradient>
+
+    <!-- Patient Cozy Teal Textured Blanket -->
+    <linearGradient id="tealBlanket" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="40%" stop-color="#0d9488" />
+      <stop offset="80%" stop-color="#0f766e" />
+      <stop offset="100%" stop-color="#115e59" />
+    </linearGradient>
+
+    <!-- Subtle Shadows and Glows -->
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="glowCyan" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="8" stdDeviation="10" flood-color="#020617" flood-opacity="0.65" />
+    </filter>
+  </defs>
+
+  <!-- Base Room Background -->
+  <rect width="800" height="600" fill="url(#bgHome)" />
+  <rect width="800" height="600" fill="url(#warmLight)" />
+
+  <!-- Background Home Bedroom Elements (Curtains, Shelves, Soft Lighting) -->
+  <g opacity="0.35">
+    <!-- Window / Curtain Sheer -->
+    <path d="M0 0 L140 0 L120 320 L0 340 Z" fill="#ffffff" opacity="0.08" />
+    <!-- Warm Bedside Lamp Base & Shade -->
+    <g transform="translate(680, 40)">
+      <ellipse cx="40" cy="50" rx="35" ry="12" fill="#fef3c7" opacity="0.4" filter="url(#softBlur)" />
+      <path d="M15 50 L25 10 L55 10 L65 50 Z" fill="#fef3c7" opacity="0.25" />
+      <rect x="38" y="50" width="4" height="65" fill="#94a3b8" />
+      <ellipse cx="40" cy="115" rx="18" ry="5" fill="#64748b" />
+    </g>
+    <!-- Bedside Table Frame -->
+    <rect x="380" y="320" width="340" height="280" rx="12" fill="#0f172a" opacity="0.8" />
+    <line x1="380" y1="320" x2="720" y2="320" stroke="#334155" stroke-width="3" />
+    <!-- Potted Plant Bokeh -->
+    <g transform="translate(720, 110)">
+      <ellipse cx="15" cy="45" rx="14" ry="16" fill="#15803d" opacity="0.4" />
+      <ellipse cx="28" cy="35" rx="12" ry="18" fill="#16a34a" opacity="0.5" />
+      <rect x="6" y="55" width="22" height="24" rx="4" fill="#cbd5e1" opacity="0.3" />
+    </g>
+  </g>
+
+  <!-- Soft Ambient Glow behind VAC unit -->
+  <circle cx="580" cy="340" r="140" fill="#38bdf8" opacity="0.12" filter="url(#softBlur)" />
+
+  <!-- ========================================== -->
+  <!-- PATIENT IN BED (LOWER RIGHT FOREGROUND)   -->
+  <!-- ========================================== -->
+  <g id="patient-section">
+    <!-- Bed Mattress & White Pillows -->
+    <path d="M520 280 C600 280, 750 300, 800 330 L800 500 L560 500 Z" fill="#f1f5f9" opacity="0.8" />
+    <!-- Patient Torso Curve / Bedding Silhouette -->
+    <path d="M500 370 C540 340, 680 340, 800 360 L800 600 L440 600 Z" fill="#0f172a" />
+
+    <!-- Patient Abdomen Skin Exposed for Wound Dressing -->
+    <path d="M560 380 C610 370, 710 375, 780 405 C750 480, 670 490, 560 460 Z" fill="url(#skinNurse)" opacity="0.9" />
+
+    <!-- VAC Negative Pressure Sterile Wound Dressing -->
+    <g transform="translate(630, 400)" filter="url(#dropShadow)">
+      <!-- Transparent Polyurethane Film Barrier -->
+      <rect x="-45" y="-22" width="90" height="52" rx="10" fill="#ffffff" fill-opacity="0.3" stroke="#e2e8f0" stroke-width="2" />
+      <!-- Black/Silver Medical Wound Foam Pad -->
+      <rect x="-30" y="-12" width="60" height="32" rx="6" fill="#334155" stroke="#0284c7" stroke-width="1.5" />
+      <!-- Vacuum Port (T.R.A.C. Pad Disc) -->
+      <circle cx="0" cy="4" r="11" fill="#f8fafc" stroke="#38bdf8" stroke-width="2" />
+      <circle cx="0" cy="4" r="5" fill="#0284c7" />
+    </g>
+
+    <!-- Patient Hospital Waffle-Knit Blanket (Teal) -->
+    <path d="M380 500 C430 450, 540 435, 610 445 C700 460, 760 485, 800 520 L800 600 L320 600 Z" fill="url(#tealBlanket)" />
+    <!-- Blanket Waffle Texture Ribs -->
+    <g opacity="0.25" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="3 3">
+      <path d="M390 520 Q 520 460 780 520" fill="none" />
+      <path d="M360 545 Q 520 485 790 550" fill="none" />
+      <path d="M340 575 Q 520 515 800 580" fill="none" />
+      <path d="M440 490 L 410 590" fill="none" />
+      <path d="M490 475 L 470 590" fill="none" />
+      <path d="M550 465 L 540 590" fill="none" />
+      <path d="M620 465 L 610 590" fill="none" />
+      <path d="M690 480 L 685 590" fill="none" />
+    </g>
+
+    <!-- Patient Hand gently resting under blanket -->
+    <path d="M680 520 C695 510, 730 520, 745 540 C735 555, 705 550, 680 535 Z" fill="url(#skinNurse)" opacity="0.95" />
+  </g>
+
+  <!-- ========================================== -->
+  <!-- VAC MEDICAL DEVICE (CENTER-RIGHT)          -->
+  <!-- ========================================== -->
+  <g id="vac-therapy-machine" transform="translate(420, 210)" filter="url(#dropShadow)">
+    <!-- Base Shadow -->
+    <ellipse cx="140" cy="275" rx="135" ry="24" fill="#020617" opacity="0.85" />
+
+    <!-- Machine Main Enclosure / Body -->
+    <!-- Dark Grey Side Wrap & Handle -->
+    <path d="M35 80 C35 40, 60 25, 95 25 L215 25 C245 25, 265 40, 265 80 L265 260 C265 272, 255 280, 240 280 L50 280 C38 280, 35 272, 35 260 Z" fill="url(#vacDarkCasing)" />
+
+    <!-- Sturdy Ergonomic Carry Handle -->
+    <path d="M100 25 C100 5, 120 -5, 150 -5 C180 -5, 200 5, 200 25" fill="none" stroke="#334155" stroke-width="16" stroke-linecap="round" />
+    <path d="M100 25 C100 5, 120 -5, 150 -5 C180 -5, 200 5, 200 25" fill="none" stroke="#64748b" stroke-width="12" stroke-linecap="round" />
+
+    <!-- White Medical Bezel (Front Face) -->
+    <path d="M45 45 C45 35, 60 30, 80 30 L210 30 C225 30, 240 35, 240 45 L240 105 L45 105 Z" fill="url(#vacWhiteBody)" />
+
+    <!-- Top Digital Control Screen & Dashboard -->
+    <rect x="65" y="42" width="130" height="48" rx="8" fill="#090d16" stroke="#475569" stroke-width="1.5" />
+    <!-- LCD Display Backlit Screen -->
+    <rect x="75" y="48" width="65" height="34" rx="4" fill="#0284c7" opacity="0.85" filter="url(#glowCyan)" />
+    <!-- Screen Negative Pressure Telemetry (e.g. -125 mmHg) -->
+    <text x="82" y="66" font-family="monospace" font-size="12" font-weight="bold" fill="#ffffff">-125</text>
+    <text x="82" y="77" font-family="sans-serif" font-size="7" font-weight="bold" fill="#e0f2fe">mmHg CONT</text>
+
+    <!-- Battery & Therapy Status LEDs -->
+    <circle cx="155" cy="56" r="3.5" fill="#10b981" filter="url(#glowCyan)" />
+    <circle cx="170" cy="56" r="3.5" fill="#38bdf8" />
+    <circle cx="185" cy="56" r="3.5" fill="#f59e0b" opacity="0.4" />
+    <!-- Soft Touch Buttons -->
+    <rect x="150" y="67" width="18" height="11" rx="3" fill="#334155" />
+    <rect x="173" y="67" width="18" height="11" rx="3" fill="#334155" />
+
+    <!-- ========================================== -->
+    <!-- CANISTER RECEPTACLE & GRADUATED CANISTER   -->
+    <!-- ========================================== -->
+    <g id="canister-unit" transform="translate(55, 100)">
+      <!-- Canister Rear Shadow -->
+      <rect x="0" y="0" width="145" height="165" rx="10" fill="#0f172a" />
+
+      <!-- Internal Suction Center Column (Black Filter Tube) -->
+      <rect x="18" y="10" width="22" height="150" rx="5" fill="#1e293b" stroke="#334155" stroke-width="1" />
+
+      <!-- Exudate Drainage Fluid (Collected Level at ~350ml) -->
+      <path d="M4 110 L141 110 L141 160 C141 165, 137 168, 130 168 L15 168 C8 168, 4 165, 4 160 Z" fill="url(#drainageLiquid)" />
+      <!-- Fluid Meniscus Reflection Curve -->
+      <path d="M4 110 Q 75 115 141 110" stroke="#7dd3fc" stroke-width="2.5" fill="none" opacity="0.8" />
+
+      <!-- Transparent Canister Acrylic Wall -->
+      <rect x="0" y="0" width="145" height="168" rx="10" fill="url(#canisterGlass)" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.6" />
+
+      <!-- Clear Specular Sheen (Glass reflection diagonal) -->
+      <path d="M12 5 L40 5 L20 160 L5 160 Z" fill="#ffffff" opacity="0.2" />
+      <path d="M135 15 L140 15 L130 160 L125 160 Z" fill="#ffffff" opacity="0.25" />
+
+      <!-- Volumetric Graduations (200, 400, 600, 800, 1000 ml) -->
+      <g fill="#ffffff" opacity="0.9" font-family="sans-serif" font-size="8" font-weight="bold">
+        <!-- 1000 ml -->
+        <line x1="45" y1="35" x2="65" y2="35" stroke="#ffffff" stroke-width="1.8" />
+        <text x="70" y="38">1000</text>
+        <line x1="45" y1="48" x2="55" y2="48" stroke="#ffffff" stroke-width="1" opacity="0.6" />
+
+        <!-- 800 ml -->
+        <line x1="45" y1="60" x2="65" y2="60" stroke="#ffffff" stroke-width="1.8" />
+        <text x="70" y="63">800</text>
+        <line x1="45" y1="73" x2="55" y2="73" stroke="#ffffff" stroke-width="1" opacity="0.6" />
+
+        <!-- 600 ml -->
+        <line x1="45" y1="85" x2="65" y2="85" stroke="#ffffff" stroke-width="1.8" />
+        <text x="70" y="88">600</text>
+        <line x1="45" y1="98" x2="55" y2="98" stroke="#ffffff" stroke-width="1" opacity="0.6" />
+
+        <!-- 400 ml -->
+        <line x1="45" y1="110" x2="65" y2="110" stroke="#ffffff" stroke-width="1.8" />
+        <text x="70" y="113">400</text>
+        <line x1="45" y1="123" x2="55" y2="123" stroke="#ffffff" stroke-width="1" opacity="0.6" />
+
+        <!-- 200 ml -->
+        <line x1="45" y1="135" x2="65" y2="135" stroke="#ffffff" stroke-width="1.8" />
+        <text x="70" y="138">200 ml</text>
+      </g>
+
+      <!-- Quick-Click Locking Canister Connector Valve (Top-Left) -->
+      <g transform="translate(18, -15)">
+        <rect x="0" y="0" width="24" height="20" rx="4" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5" />
+        <rect x="5" y="-8" width="14" height="10" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+        <circle cx="12" cy="-4" r="3" fill="#0284c7" />
+      </g>
+    </g>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- MEDICAL SUCTION TUBING CONNECTING VAC TO   -->
+  <!-- PATIENT DRESSING                          -->
+  <!-- ========================================== -->
+  <g id="suction-tubing">
+    <!-- Tube Shadow -->
+    <path d="M495 295 C370 280, 310 440, 440 500 C520 540, 580 430, 630 404" 
+          fill="none" stroke="#020617" stroke-width="12" opacity="0.45" />
+
+    <!-- Outer Clear Silicone Wall -->
+    <path d="M495 295 C370 280, 310 440, 440 500 C520 540, 580 430, 630 404" 
+          fill="none" stroke="url(#tubeGlow)" stroke-width="9" stroke-linecap="round" />
+
+    <!-- Inner Core Fluid / Air Luminal Channel -->
+    <path d="M495 295 C370 280, 310 440, 440 500 C520 540, 580 430, 630 404" 
+          fill="none" stroke="#38bdf8" stroke-width="4" stroke-opacity="0.8" stroke-linecap="round" />
+
+    <!-- Specular Highlight Line on tubing -->
+    <path d="M493 293 C368 278, 308 438, 438 498 C518 538, 578 428, 628 402" 
+          fill="none" stroke="#ffffff" stroke-width="1.8" opacity="0.9" />
+
+    <!-- In-Line Clamp & Luer-Lock Joint -->
+    <g transform="translate(365, 410) rotate(-45)">
+      <rect x="-8" y="-6" width="16" height="12" rx="3" fill="#10b981" stroke="#ffffff" stroke-width="1" />
+    </g>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- MALE NURSE (LEFT & CENTER COMPOSITION)    -->
+  <!-- ========================================== -->
+  <g id="male-nurse" filter="url(#dropShadow)">
+    <!-- Lower Body / Kneeling Navy Pants -->
+    <path d="M0 450 L180 420 L280 500 L320 600 L0 600 Z" fill="#1e3a8a" />
+    <!-- Knee & Scrub Trouser Fold Highlights -->
+    <path d="M120 480 Q 220 470 280 520" stroke="#2563eb" stroke-width="6" fill="none" opacity="0.4" />
+
+    <!-- Scrub Shirt Torso (V-Neck Medical Blue) -->
+    <path d="M0 240 C50 160, 150 140, 240 150 C290 155, 340 185, 370 230 C380 270, 375 380, 360 460 C260 480, 100 480, 0 460 Z" fill="url(#scrubsBlue)" />
+
+    <!-- Right Shoulder & Arm Reaching toward Device -->
+    <path d="M280 180 C360 220, 420 300, 450 380 C440 410, 390 410, 360 360 C330 300, 300 240, 260 220 Z" fill="url(#scrubsShadow)" />
+    <!-- Arm Highlights -->
+    <path d="M290 190 Q 380 270 420 370" stroke="#3b82f6" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.4" />
+
+    <!-- V-Neck Collar Detail -->
+    <path d="M185 145 L220 225 L255 148" fill="#1e40af" />
+    <path d="M185 145 L220 225 L255 148" stroke="#1d4ed8" stroke-width="4" fill="none" />
+    <!-- Undershirt visible in V-neck -->
+    <path d="M205 175 L220 205 L235 175 Z" fill="#172554" />
+
+    <!-- Hospital Identification Badge & Clip Lanyard -->
+    <g transform="translate(255, 230)">
+      <!-- Blue Retractable Reel -->
+      <circle cx="12" cy="0" r="10" fill="#0284c7" stroke="#38bdf8" stroke-width="1.5" />
+      <circle cx="12" cy="0" r="4" fill="#ffffff" />
+      <line x1="12" y1="10" x2="12" y2="28" stroke="#cbd5e1" stroke-width="2" />
+      <!-- Clear Plastic Badge Holder -->
+      <rect x="-4" y="28" width="32" height="48" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" />
+      <!-- Badge Photo Avatar Placeholder -->
+      <rect x="0" y="32" width="12" height="14" rx="2" fill="#0284c7" />
+      <!-- Hospital Text Lines & Barcode -->
+      <rect x="15" y="34" width="10" height="2" fill="#475569" />
+      <rect x="15" y="38" width="8" height="2" fill="#475569" />
+      <rect x="15" y="42" width="10" height="2" fill="#10b981" />
+      <rect x="0" y="64" width="24" height="4" fill="#0f172a" />
+    </g>
+
+    <!-- Nurse Neck & Throat -->
+    <path d="M190 110 C190 140, 240 140, 245 110 Z" fill="url(#skinNurse)" />
+
+    <!-- Nurse Head, Face, Beard & Hair -->
+    <g id="nurse-head">
+      <!-- Neck Shadow under Jawline -->
+      <path d="M175 90 C185 130, 255 130, 270 95 Z" fill="#a26a3e" opacity="0.6" />
+
+      <!-- Head Base Profile (Looking down-right at patient & VAC machine) -->
+      <path d="M165 60 C165 -15, 270 -25, 290 35 C305 75, 280 115, 240 125 C200 130, 165 110, 165 60 Z" fill="url(#skinNurse)" />
+
+      <!-- Dark Trimmed Hair (Short modern haircut) -->
+      <path d="M160 55 C160 -15, 230 -30, 280 -10 C300 0, 305 30, 290 45 C270 30, 230 15, 185 35 C175 40, 165 48, 160 55 Z" fill="#1c1917" />
+
+      <!-- Forehead & Eyebrow -->
+      <path d="M260 30 C270 30, 285 34, 290 40" stroke="#1c1917" stroke-width="4.5" stroke-linecap="round" fill="none" />
+
+      <!-- Kind Concentrated Eye (Looking Downward) -->
+      <ellipse cx="278" cy="48" rx="6" ry="4" fill="#ffffff" />
+      <circle cx="280" cy="49" r="3" fill="#292524" />
+      <!-- Eyelid fold -->
+      <path d="M272 44 Q 280 41 288 47" stroke="#9a3412" stroke-width="1.8" fill="none" />
+
+      <!-- Nose Bridge & Tip -->
+      <path d="M285 42 L298 65 L288 70" fill="url(#skinNurse)" stroke="#bd8259" stroke-width="1.5" stroke-linejoin="round" />
+
+      <!-- Ear (Side Profile) -->
+      <ellipse cx="195" cy="65" rx="11" ry="16" fill="url(#skinNurse)" stroke="#bd8259" stroke-width="1.5" />
+      <path d="M193 58 Q 198 65 194 72" stroke="#a26a3e" stroke-width="2" fill="none" />
+
+      <!-- Trimmed Beard & Mustache (Dark & Professional) -->
+      <path d="M205 75 C215 110, 235 125, 260 120 C280 115, 295 95, 298 75 C285 75, 275 82, 265 82 C255 82, 235 75, 205 75 Z" fill="#292524" opacity="0.95" />
+      <!-- Mustache line -->
+      <path d="M275 75 Q 288 77 296 82" stroke="#1c1917" stroke-width="4" stroke-linecap="round" fill="none" />
+      <!-- Gentle compassionate mouth line -->
+      <path d="M275 87 Q 283 89 290 86" stroke="#a26a3e" stroke-width="2.5" stroke-linecap="round" fill="none" />
+    </g>
+
+    <!-- Nurse Right Gloved Hand (Supporting the Graduated Canister) -->
+    <g id="right-gloved-hand" transform="translate(415, 370)" filter="url(#dropShadow)">
+      <!-- Wrist in Cyan Nitrile Glove -->
+      <path d="M0 25 L45 0 L65 30 L15 65 Z" fill="url(#gloveCyan)" />
+      <!-- Palm & Fingers stabilizing canister base -->
+      <path d="M40 5 C55 10, 85 20, 105 35 C100 50, 75 60, 45 55 Z" fill="url(#gloveCyan)" />
+      <!-- Index Finger -->
+      <rect x="70" y="15" width="45" height="14" rx="7" fill="url(#gloveCyan)" stroke="#0284c7" stroke-width="1" />
+      <!-- Middle Finger -->
+      <rect x="68" y="27" width="44" height="14" rx="7" fill="url(#gloveCyan)" stroke="#0369a1" stroke-width="1" />
+      <!-- Ring & Little Finger -->
+      <rect x="62" y="39" width="40" height="13" rx="6.5" fill="url(#gloveCyan)" stroke="#0369a1" stroke-width="1" />
+      <!-- Thumb wrapping over canister -->
+      <path d="M35 15 C45 0, 70 -5, 85 8 C75 18, 55 20, 40 25 Z" fill="url(#gloveCyan)" stroke="#38bdf8" stroke-width="1.5" />
+      <!-- Specular Glove Sheen -->
+      <path d="M50 15 Q 80 20 95 32" stroke="#bae6fd" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.7" />
+    </g>
+
+    <!-- Nurse Left Arm & Gloved Hand (Adjusting Top VAC Knob / Screen) -->
+    <g id="left-gloved-hand" transform="translate(480, 195)" filter="url(#dropShadow)">
+      <!-- Left Forearm from Left Top -->
+      <path d="M-80 -40 C-30 -10, 10 10, 40 25 L25 55 C-5 40, -40 20, -95 0 Z" fill="url(#scrubsBlue)" />
+      <!-- Glove Cuff -->
+      <path d="M15 20 C25 25, 35 32, 42 42 L25 55 C18 45, 10 35, 2 28 Z" fill="#0369a1" />
+      <!-- Gloved Hand touching top knob -->
+      <path d="M35 25 C45 15, 65 15, 78 28 C75 42, 55 52, 35 45 Z" fill="url(#gloveCyan)" />
+      <!-- Index Finger touching knob -->
+      <rect x="60" y="16" width="32" height="11" rx="5.5" fill="url(#gloveCyan)" stroke="#38bdf8" stroke-width="1.2" transform="rotate(15 60 16)" />
+      <!-- Thumb resting nearby -->
+      <ellipse cx="55" cy="42" rx="10" ry="7" fill="url(#gloveCyan)" />
+      <!-- Glove Highlight -->
+      <path d="M45 22 Q 65 20 78 28" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.8" />
+    </g>
+  </g>
+
+  <!-- ========================================== -->
+  <!-- OVERLAY BADGES & BRANDING FOR CLINICAL PRO -->
+  <!-- ========================================== -->
+  <!-- Subtle Gradient Vignette Frame -->
+  <rect width="800" height="600" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="2" rx="0" />
+
+  <!-- High-Tech Medical Status Pill (Top Left) -->
+  <g transform="translate(24, 24)">
+    <rect width="180" height="34" rx="17" fill="#020617" fill-opacity="0.85" stroke="#38bdf8" stroke-width="1.5" />
+    <circle cx="17" cy="17" r="5" fill="#10b981" filter="url(#glowCyan)" />
+    <text x="32" y="22" font-family="sans-serif" font-size="11" font-weight="bold" fill="#ffffff" letter-spacing="0.5">VAC THERAPY • NPWT</text>
+  </g>
+
+  <!-- Pressure Indicator Watermark (Bottom Left) -->
+  <g transform="translate(24, 545)">
+    <rect width="210" height="32" rx="10" fill="#020617" fill-opacity="0.75" stroke="#334155" stroke-width="1" />
+    <text x="14" y="21" font-family="sans-serif" font-size="11" font-weight="bold" fill="#7dd3fc">
+      علاج الجروح بالضغط السلبي
+    </text>
+  </g>
+</svg>

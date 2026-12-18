@@ -1,0 +1,186 @@
+<svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    {/* Blue Figure Gradient */}
+    <linearGradient id="blueFigure" x1="120" y1="140" x2="250" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00A2FF" />
+      <stop offset="35%" stop-color="#0077F0" />
+      <stop offset="80%" stop-color="#0050D0" />
+      <stop offset="100%" stop-color="#003EAF" />
+    </linearGradient>
+
+    {/* Blue Arm Highlight */}
+    <linearGradient id="blueArm" x1="140" y1="160" x2="250" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00B4FF" />
+      <stop offset="100%" stop-color="#0066E5" />
+    </linearGradient>
+
+    {/* Green Figure Gradient */}
+    <linearGradient id="greenFigure" x1="380" y1="140" x2="250" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60DC18" />
+      <stop offset="40%" stop-color="#38BE1C" />
+      <stop offset="80%" stop-color="#1BA226" />
+      <stop offset="100%" stop-color="#0E781E" />
+    </linearGradient>
+
+    {/* Green Arm Highlight */}
+    <linearGradient id="greenArm" x1="360" y1="160" x2="250" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#72E824" />
+      <stop offset="100%" stop-color="#28BA22" />
+    </linearGradient>
+
+    {/* House Blue Gradient */}
+    <linearGradient id="houseBlue" x1="200" y1="220" x2="300" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0072F5" />
+      <stop offset="100%" stop-color="#004EC2" />
+    </linearGradient>
+
+    {/* Soft Glow/Shadow */}
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.22" />
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    {/* ===== 1. LEFT BLUE BODY & WING ===== */}
+    {/* Outer blue wing flaring up and sweeping to the bottom heart tip */}
+    <path
+      d="M 250,172
+         C 210,195 160,240 144,300
+         C 130,355 170,400 250,425
+         C 225,410 190,375 180,335
+         C 165,280 205,225 250,172 Z"
+      fill="url(#blueFigure)"
+    />
+
+    {/* Left Blue Caregiver Torso & Outer Curve */}
+    <path
+      d="M 148,205
+         C 105,200 82,205 82,205
+         C 100,230 115,280 115,325
+         C 115,385 185,420 250,425
+         C 180,410 135,360 138,300
+         C 140,260 148,225 148,205 Z"
+      fill="url(#blueFigure)"
+    />
+
+    {/* Main Left Blue Swirl Wrapping Heart Aperture */}
+    <path
+      d="M 265,170
+         C 220,185 170,225 144,285
+         C 118,345 155,405 250,426
+         C 160,395 130,335 150,270
+         C 170,205 220,175 265,170 Z"
+      fill="url(#blueFigure)"
+    />
+
+    {/* Left Arm arching over to meet green figure */}
+    <path
+      d="M 148,205
+         C 175,180 215,168 252,172
+         C 230,185 195,198 165,220
+         C 152,215 148,208 148,205 Z"
+      fill="url(#blueArm)"
+    />
+
+    {/* Left Blue Head */}
+    <circle cx="150" cy="175" r="32" fill="url(#blueFigure)" />
+
+
+    {/* ===== 2. RIGHT GREEN BODY & WING ===== */}
+    {/* Outer green wing flaring up and sweeping down */}
+    <path
+      d="M 252,172
+         C 290,195 340,240 356,300
+         C 370,355 330,400 250,425
+         C 275,410 310,375 320,335
+         C 335,280 295,225 252,172 Z"
+      fill="url(#greenFigure)"
+    />
+
+    {/* Right Green Caregiver Torso & Outer Flare */}
+    <path
+      d="M 352,205
+         C 395,200 418,205 418,205
+         C 400,230 385,280 385,325
+         C 385,385 315,420 250,425
+         C 320,410 365,360 362,300
+         C 360,260 352,225 352,205 Z"
+      fill="url(#greenFigure)"
+    />
+
+    {/* Main Right Green Swirl */}
+    <path
+      d="M 235,170
+         C 280,185 330,225 356,285
+         C 382,345 345,405 250,426
+         C 340,395 370,335 350,270
+         C 330,205 280,175 235,170 Z"
+      fill="url(#greenFigure)"
+    />
+
+    {/* Right Arm arching over */}
+    <path
+      d="M 352,205
+         C 325,180 285,168 248,172
+         C 270,185 305,198 335,220
+         C 348,215 352,208 352,205 Z"
+      fill="url(#greenArm)"
+    />
+
+    {/* Right Green Head */}
+    <circle cx="350" cy="175" r="32" fill="url(#greenFigure)" />
+
+
+    {/* ===== 3. CENTER WHITE HEART/DIAMOND APERTURE ===== */}
+    <path
+      d="M 250,192
+         L 326,268
+         C 336,278 336,294 326,304
+         L 250,380
+         L 174,304
+         C 164,294 164,278 174,268
+         Z"
+      fill="#FFFFFF"
+    />
+
+
+    {/* ===== 4. BLUE HOUSE WITH CHIMNEY & 4 WINDOW PANES ===== */}
+    {/* Chimney on the right roof slope */}
+    <path
+      d="M 284,244
+         L 284,228
+         C 284,225 286,223 289,223
+         L 301,223
+         C 304,223 306,225 306,228
+         L 306,266
+         Z"
+      fill="url(#houseBlue)"
+    />
+
+    {/* Pitched Roof (Thick curved Chevron) */}
+    <path
+      d="M 241.5,231
+         L 182,284
+         C 177,288.5 177,296 182,300.5
+         C 187,305 194.5,305 199,300.5
+         L 250,255
+         L 301,300.5
+         C 305.5,305 313,305 318,300.5
+         C 323,296 323,288.5 318,284
+         L 258.5,231
+         C 253.5,226.5 246.5,226.5 241.5,231
+         Z"
+      fill="url(#houseBlue)"
+    />
+
+    {/* 4 Square Window Panes (2x2 Grid) */}
+    {/* Top-Left Pane */}
+    <rect x="223" y="284" width="22" height="22" rx="4" fill="url(#houseBlue)" />
+    {/* Top-Right Pane */}
+    <rect x="255" y="284" width="22" height="22" rx="4" fill="url(#houseBlue)" />
+    {/* Bottom-Left Pane */}
+    <rect x="223" y="316" width="22" height="22" rx="4" fill="url(#houseBlue)" />
+    {/* Bottom-Right Pane */}
+    <rect x="255" y="316" width="22" height="22" rx="4" fill="url(#houseBlue)" />
+  </g>
+</svg>
